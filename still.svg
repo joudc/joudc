@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280">
+
+<title>Joud Al-Sulaiman</title>
+
+<defs>
+<radialGradient id="bg" cx="78%" r="65%">
+<stop stop-color="#291152"/>
+<stop offset=".48" stop-color="#17092f"/>
+<stop offset="1" stop-color="#0e051d"/>
+</radialGradient>
+
+<radialGradient id="glow">
+<stop stop-color="#a273ff" stop-opacity=".32"/>
+<stop offset="1" stop-color="#834fff" stop-opacity="0"/>
+</radialGradient>
+
+<linearGradient id="purple" x1=".3" x2=".6" y2="1">
+<stop stop-color="#f7edff"/>
+<stop offset=".52" stop-color="#c294ff"/>
+<stop offset="1" stop-color="#8752ff"/>
+</linearGradient>
+
+<path id="arrow" d="M0 0V132L34 99 66 153 95 136 63 82 109 78Z"/>
+</defs>
+
+<style>
+.j,.burst{opacity:0}
+.dot,.key{
+transform-box:fill-box;
+transform-origin:center
+}
+
+@media not all{
+.dot{animation:wave 6s ease-in-out infinite}
+.key{animation:pop 6s ease-in-out infinite}
+.j{animation:mark 6s infinite}
+.hand{animation:glide 6s ease-in-out infinite}
+.burst{animation:scatter 6s infinite}
+.dust{animation:float 3s ease-in-out infinite}
+}
+
+@keyframes wave{
+0%,25%,100%{opacity:.8}
+12%{
+fill:white;
+transform:translateY(-4px) scale(1.2)
+}
+}
+
+@keyframes glide{
+0%,100%{
+transform:translate(929px,102px) rotate(-16deg)
+}
+20%{
+transform:translate(977px,118px) rotate(-10deg)
+}
+39%,45%{
+transform:translate(905px,79px) rotate(-17deg)
+}
+42%{
+transform:translate(905px,79px) rotate(-17deg) scale(.88)
+}
+65%{
+transform:translate(981px,112px) rotate(-12deg)
+}
+}
+
+@keyframes pop{
+0%,29%,87%,100%{transform:scale(1)}
+37%{transform:scale(1.13)}
+42%{transform:scale(.85)}
+48%{transform:scale(1.48)}
+54%,74%{transform:scale(1.31)}
+}
+
+@keyframes mark{
+42%,85%{opacity:0}
+47%,76%{opacity:1}
+}
+
+@keyframes scatter{
+0%,41%{
+transform:scale(.2);
+opacity:0
+}
+43%{opacity:1}
+60%,100%{
+transform:scale(1.6);
+opacity:0
+}
+}
+
+@keyframes float{
+50%{
+transform:translateY(-5px);
+opacity:.55
+}
+}
+</style>
+
+<rect width="1200" height="280" rx="24" fill="url(#bg)"/>
+
+<circle cx="910" cy="98" r="135" fill="url(#glow)"/>
+
+<text x="64" y="138"
+fill="#fcf9ff"
+font-family="Arial,sans-serif"
+font-weight="700"
+font-size="68"
+letter-spacing="-2.5">Joud Al-Sulaiman</text>
+
+<text x="68" y="196"
+fill="#c9aaff"
+font-family="Consolas,monospace"
+font-size="30"
+letter-spacing="-.7">Designing. Coding. Creating.</text>
+
+<g class="dust" fill="#9660ff" opacity=".75">
+<path d="M935 41h8v8h-8z
+M962 30h5v5h-5z
+M858 56h6v6h-6z
+M1029 79h10v10h-10z
+M1069 68h5v5h-5z
+M1088 132h17v17h-17z
+M1105 115h17v17h-17z
+M1137 96h6v6h-6z
+M1113 200h7v7h-7z
+M818 217h5v5h-5z
+M850 192h10v10h-10z
+M891 175h5v5h-5z
+M926 225h7v7h-7z
+M782 79h6v6h-6z
+M732 118h3v3h-3z"/>
+</g>
+
+<g fill="#9865ff">
+<rect class='dot' x='622' y='191' width='3' height='3' style='animation-delay:0ms'/><rect class='dot' x='642' y='188' width='4' height='4' style='animation-delay:180ms'/><rect class='dot' x='664' y='184' width='6' height='6' style='animation-delay:360ms'/><rect class='dot' x='688' y='178' width='8' height='8' style='animation-delay:540ms'/><rect class='dot' x='716' y='169' width='11' height='11' style='animation-delay:720ms'/><rect class='dot' x='748' y='157' width='14' height='14' style='animation-delay:900ms'/><rect class='dot' x='784' y='141' width='19' height='19' style='animation-delay:1080ms'/><rect class='dot' x='823' y='120' width='25' height='25' style='animation-delay:1260ms'/><rect class='dot' x='848' y='90' width='30' height='30' style='animation-delay:1440ms'/>
+</g>
+
+<g transform="translate(897 71)">
+
+<path class="burst" fill="#ecd6ff"
+d="M-65 -28h6v6h-6z
+M-33 -45h5v5h-5z
+M10 -42h5v5h-5z
+M49 -27h7v7h-7z
+M70 5h6v6h-6z
+M-80 13h5v5h-5z
+M-16 63h6v6h-6z
+M20 49h5v5h-5z"/>
+
+<g class="key">
+<rect x="-19" y="-19" width="38" height="38"
+fill="url(#purple)"/>
+
+<path class="j" fill="#31135b"
+d="M-5 -10h13V3a8 8 0 0 1-16 0h5a3 3 0 0 0 6 0v-8h-8ZM-9 -14h3v3h-3Z"/>
+
+</g>
+</g>
+
+<g class="hand" transform="translate(929 102) rotate(-16)">
+<use href="#arrow" fill="#5123ae" y="7"/>
+<use href="#arrow" fill="url(#purple)"
+stroke="#eddbff" stroke-width="2"
+stroke-linejoin="round"/>
+</g>
+
+</svg>
